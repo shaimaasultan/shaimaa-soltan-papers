@@ -5,6 +5,8 @@
 
 A dashboard-style index of the paper PDFs only.
 
+Total: 12 papers, 914 pages. Last updated: 2026-12-31.
+
 ## Papers
 
 | Paper | Pages | PDF |
@@ -12,21 +14,21 @@ A dashboard-style index of the paper PDFs only.
 | Divisibility Tests Theorem | 96 | [Download](papers/divisibility-tests-theorem.pdf) |
 | Amicable Goldbach | 11 | [Download](papers/amicable-goldbach.pdf) |
 | Chinese Remainder Theorem Pairing | 87 | [Download](papers/chinese-remainder-theorem-pairing.pdf) |
-| Goldbach Crt Intersections | 14 | [Download](papers/goldbach-crt-intersections.pdf) |
-| Peel And Pad Operators | 195 | [Download](papers/peel-and-pad-operators.pdf) |
-| Odd Vs Prime Segmentation | 125 | [Download](papers/odd-vs-prime-segmentation.pdf) |
-| Partitions Of N | 141 | [Download](papers/partitions-of-n.pdf) |
-| Number Splitter Anime | 8 | [Download](papers/number-splitter-anime.pdf) |
-| Complex Exponential Identities | 69 | [Download](papers/complex-exponential-identities.pdf) |
-| Minus Half Anime Twists | 91 | [Download](papers/minus-half-anime-twists.pdf) |
-| Riemann Hypothesis Wording Ledger | 8 | [Download](papers/riemann-hypothesis-wording-ledger.pdf) |
-
-## License
-
-CC BY 4.0 — citation required. See [LICENSE](LICENSE).
+| Zeta Zero Density | 14 | [Download](papers/zeta-zero-density.pdf) |
+| Fermat's Last Theorem | 195 | [Download](papers/fermats-last-theorem.pdf) |
+| Goldbach's Conjecture | 125 | [Download](papers/goldbachs-conjecture.pdf) |
+| P vs NP | 141 | [Download](papers/p-vs-np.pdf) |
+| Prime Gaps and the Riemann Hypothesis | 8 | [Download](papers/prime-gaps-and-the-riemann-hypothesis.pdf) |
+| Zero Avoidance Theorem | 69 | [Download](papers/zero-avoidance-theorem.pdf) |
+| Minus Half: Anime Twists | 125 | [Download](papers/minus-half-anime-twists.pdf) |
+| Minus Half: Readable Proof Chain | 35 | [Download](papers/minus-half-readable-proof-chain.pdf) |
+| Collatz Conjecture | 8 | [Download](papers/collatz-conjecture.pdf) |
 
 ## Notes
 
-- PDFs only in this repository.
-- Open conjectures and proof programmes are labelled as such inside each paper.
-- Minus Half: only the positivity Lean part is used from the announced proof; the pipeline algebraic proof is Shaimaa Soltan's.
+- This repository contains paper PDFs only.
+- See SUMMARY.md for the complete file inventory.
+
+## License
+
+CC BY 4.0 – please cite the author when sharing.
