@@ -3,16 +3,17 @@
 - Repository: https://github.com/shaimaasultan/shaimaa-soltan-papers
 - First deployed to GitHub: 2026-12-29
 - Last updated: 2026-12-31
-- Total number of files in the repo: 83
-- Total size of files: 49347836 bytes (47.06 MiB)
+- Total number of files in the repo: 84
+- Total size of files: 49347925 bytes (47.06 MiB)
 - Paper PDFs: 12
 - Scripts: 68
-- Other files: README.md, LICENSE, SUMMARY.md
+- Other files: CODEOWNERS,README.md, LICENSE, SUMMARY.md
 
 ## Files and sizes
 
 | File | Pages | Size (bytes) | Size (MiB) | First GitHub deploy date | Latest update date |
 |---|---:|---:|---:|---|---|
+|CODEOWNERS|–|17|0.000|2026-12-31|2026-12-31|
 | LICENSE | — | 368 | 0.000 | 2026-12-29 | 2026-12-29 |
 | README.md | — | 1447 | 0.001 | 2026-12-29 | 2026-12-29 |
 | papers/amicable-goldbach.pdf | 11 | 162971 | 0.155 | 2026-12-29 | 2026-12-29 |
