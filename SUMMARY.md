@@ -4,7 +4,7 @@
 - First deployed to GitHub: 2026-12-29
 - Last updated: 2026-12-31
 - Total number of files in the repo: 84
-- Total size of files: 49347925 bytes (47.06 MiB)
+- Total size of files: 49347911 bytes (47.06 MiB)
 - Paper PDFs: 12
 - Scripts: 68
 - Other files: CODEOWNERS,README.md, LICENSE, SUMMARY.md
@@ -96,4 +96,4 @@
 | scripts/three_parts_check.py | — | 2020 | 0.002 | 2026-12-29 | 2026-12-29 |
 | scripts/two_fraction_count_check.py | — | 926 | 0.001 | 2026-12-29 | 2026-12-29 |
 | scripts/w_hadamard_check.py | — | 1486 | 0.001 | 2026-12-29 | 2026-12-29 |
-| SUMMARY.md | — | 7551 | 0.007 | 2026-12-29 | 2026-12-31 |
+| SUMMARY.md | — | 7609 | 0.007 | 2026-12-29 | 2026-12-31 |
